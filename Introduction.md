@@ -1,0 +1,1 @@
+For my Third Year Project, I have decided to create an Ionic 2 Food Outlet Review app using a MEAN stack. 
