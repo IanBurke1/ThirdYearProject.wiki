@@ -13,7 +13,7 @@ MEAN is an acronym which stands for MongoDB, Express, Angularjs and Nodejs. The 
 MongoDB is one of the most popular open source NoSQL database that uses a document-oriented data model. It stores data in JSON (JavaScript Object Notation) like documents. It is non-relational database with dynamic schema. MongoDB is horizontally scalable and easy for both the developers and administrators to manage. MongoDB is written in C++ and is currently being used by some big companies like Google, Facebook, Cisco, Ebay and SAP.
 ### *NoSQL databases* 
 A NoSQL (non SQL) database provides a mechanism for storage and retrieval of data which is modeled differently using document based, key-value pairs and graphs than a relational database that uses tables and rows with standard schema definitions which it needs to adhere to. It is an alternative to the Structured Query Language (SQL). NoSQL databases are increasingly used for big data especially large sets of distributed data and real-time web applications. NoSQL is still a relatively young technology without the set of standards that SQL databases like MySQL offer.
-
+![](https://docs.mongodb.com/manual/_images/crud-annotated-document.bakedsvg.svg)
 
 # Express
 Express is an minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. Express helps organise your web application into an MVC (Model View Controller) architecture on the server side. Basically it helps you manage everything from routes to handling requests and views. Express is compared to Ruby on Rails.
