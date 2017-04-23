@@ -1,0 +1,1 @@
+Over the course of the semester, this project has broaden my knowledge and understanding on working with new technologies such as Ionic 2, Angular2 and the MEAN stack. 
