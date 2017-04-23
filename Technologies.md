@@ -3,6 +3,8 @@ Ionic is the world's most popular cross-platform mobile development technology. 
 
 Ionic 2.0.0 was released in 2017, with improved performance and reduced the complexity of the code making it easier to create apps. Ionic 3.0.0 is currently being released followed by angular 4.
 
+![](https://cloud.githubusercontent.com/assets/22341150/25317331/df89572e-286e-11e7-8034-1d1770fb7d0f.PNG)
+
 # MEAN Stack
 MEAN is an acronym which stands for MongoDB, Express, Angularjs and Nodejs. The MEAN stack is a collection of javascript based technologies used to develop web applications. Nodejs and Express is used to build the server. The Angular app will make http calls to the server to retrieve/POST data. The server will hook up to a Mongo Database. There are two sides to the stack, the front-end and the back-end. The only thing connecting the two ends will be HTTP calls. So you will build the server/database totally separate and different than the front end. MEAN is full stack javascript.
 
