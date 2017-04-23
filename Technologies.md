@@ -7,7 +7,7 @@ Ionic 2.0.0 was released in 2017, with improved performance and reduced the comp
 
 # MEAN Stack
 MEAN is an acronym which stands for MongoDB, Express, Angularjs and Nodejs. The MEAN stack is a collection of javascript based technologies used to develop web applications. Nodejs and Express is used to build the server. The Angular app will make http calls to the server to retrieve/POST data. The server will hook up to a Mongo Database. There are two sides to the stack, the front-end and the back-end. The only thing connecting the two ends will be HTTP calls. So you will build the server/database totally separate and different than the front end. MEAN is full stack javascript.
-![](https://www.google.ie/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjx3cKMu7vTAhUnJ8AKHdSCACoQjRwIBw&url=https%3A%2F%2Fscotch.io%2Ftutorials%2Fcreating-a-single-page-todo-app-with-node-and-angular&psig=AFQjCNH79XlS4Y6MLt4_sjJ5gytV15PJLg&ust=1493067236854910)
+![](https://cask.scotch.io/2013/11/mean.jpg)
 
 # MongoDB
 MongoDB is one of the most popular open source NoSQL database that uses a document-oriented data model. It stores data in JSON (JavaScript Object Notation) like documents. It is non-relational database with dynamic schema. MongoDB is horizontally scalable and easy for both the developers and administrators to manage. MongoDB is written in C++ and is currently being used by some big companies like Google, Facebook, Cisco, Ebay and SAP.
