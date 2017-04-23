@@ -1,0 +1,7 @@
+To run and use the app, you will need to download the following:
+- Ionic 2 and Cordova
+- MongoDB 
+- Node.js
+- Express
+
+Click [here](https://github.com/ianburkeixiv/ThirdYearProject/blob/master/Install%26ConfigManual.docx) and download the word document for the full installation and configuration guide.
