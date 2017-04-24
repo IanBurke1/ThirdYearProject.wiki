@@ -6,7 +6,7 @@ To use the application, you will need to download the following:
 - Express
 
 ## Installation and Configuration
-Click [here](https://github.com/ianburkeixiv/ThirdYearProject/raw/master/Install%26ConfigManual.docx) to **download **the word document for the full installation and configuration guide.
+Click [here](https://github.com/ianburkeixiv/ThirdYearProject/raw/master/Install%26ConfigManual.docx) to **download ** the word document for the full installation and configuration guide.
 
 
 ## User Guide
