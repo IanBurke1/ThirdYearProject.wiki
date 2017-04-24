@@ -1,6 +1,11 @@
 # Idea Generation
 At the start, I was trying to brainstorm ideas for the project. I wanted to try something new and saw that Ionic released Ionic 2 which is the newest version of the Ionic framework. The feedback from other students was that the newer version is easier and more simpler to create apps than the old version which I worked on in second year. I did some research on Ionic 2 and while googling around I found the MEAN (MongoDB, Express.js, Angular, Node.js) stack. There were various tutorials online on how to create Ionic 2 app with the MEAN stack implementation. One thing led to another and so I figured I could use Ionic 2 and the MEAN stack in my project. I wanted to keep it simple and decided to go with a review app. 
 
+# Architecture
+
+![](http://www.codeproject.com/KB/Nodejs/1070392/globalArchitecture.png)
+
+
 # Why Ionic 2?
 
 ### Components and Directives
@@ -11,6 +16,3 @@ New and improved dependency injection model in Angular2 opens more opportunities
 
 ### TypeScript
 TypeScript is a form of JavaScript which knows types and classes and can be compiled to JavaScript. TypeScript includes many aspects of object orientation such as inheritance and interfaces. Angular2 uses TypeScript because of its functionality and its libraries can be used e.g. you can use the MongDB interface because it already has a connector in TypeScript.
-
-# Architecture
-![](http://www.codeproject.com/KB/Nodejs/1070392/globalArchitecture.png)
