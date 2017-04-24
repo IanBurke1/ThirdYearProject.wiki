@@ -30,7 +30,7 @@ AngularJS teaches the browser new syntax through a construct called directives. 
 - Attaching new behaviour to DOM elements, such as DOM event handling.
 - Grouping of HTML into reusable components.
 
-AngularJS was built with the CRUD (Create Read Update Delete application in mind. CRUD applications represent the majority of web applications. Games and GUI editors are examples of applications with intensive and tricky DOM manipulation.
+AngularJS was built with the CRUD (Create, Read, Update, Delete) application in mind. CRUD applications represent the majority of web applications. The CRUD functions are the user interfaces to databases, as they permit users to create, view, modify and alter data. Games and GUI editors are examples of applications with intensive and tricky DOM manipulation.
 
 # Node.js
 [Node.js](https://nodejs.org/en/) is an open source, cross platform Javascript runtime environment for executing JavaScript code server-side. It is built on Google Chrome's V8 JavaScript runtime for easily building fast and scalable network applications. Node.js uses an event-driven, non-blocking I/O (input/output) model that makes it lightweight and efficient, perfect for data-intensive real time applications that run across distributed devices.
