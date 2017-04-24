@@ -11,3 +11,6 @@ New and improved dependency injection model in Angular2 opens more opportunities
 
 ### TypeScript
 TypeScript is a form of JavaScript which knows types and classes and can be compiled to JavaScript. TypeScript includes many aspects of object orientation such as inheritance and interfaces. Angular2 uses TypeScript because of its functionality and its libraries can be used e.g. you can use the MongDB interface because it already has a connector in TypeScript.
+
+
+![](http://www.codeproject.com/KB/Nodejs/1070392/globalArchitecture.png)
