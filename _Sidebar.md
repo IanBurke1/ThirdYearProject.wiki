@@ -1,5 +1,5 @@
-- Introduction
-- System Requirements
-- Technologies
-- Design Methodology
-- Conclusion
+[Introduction](https://github.com/ianburkeixiv/ThirdYearProject/wiki/Introduction) 
+[System Requirements](https://github.com/ianburkeixiv/ThirdYearProject/wiki/System-Requirements)
+[Technologies](https://github.com/ianburkeixiv/ThirdYearProject/wiki/Technologies)
+[Design Methodologies](https://github.com/ianburkeixiv/ThirdYearProject/wiki/Design-Methodology)
+[Conclusion](https://github.com/ianburkeixiv/ThirdYearProject/wiki/Conclusion)
