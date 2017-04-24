@@ -18,6 +18,8 @@ A NoSQL (non SQL) database provides a mechanism for storage and retrieval of dat
 # Express
 [Express](https://expressjs.com/) is an minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. Express helps organise your web application into an MVC (Model View Controller) architecture on the server side. Basically it helps you manage everything from routes to handling requests and views. Express is compared to Ruby on Rails.
 
+![](https://developer.chrome.com/static/images/mvc.png)
+
 # Angular2
 [Angular](https://angular.io/) also referred to angularJS, is a JavaScript-based open source front-end web application framework which is structural for dynamic web apps. It lets you use HTML (Hyper Text Mark-up Language) as your template language and lets you extend HTML's syntax to express your application's components clearly. Angular uses data binding (sync data between the model and the view) and dependency injection (Creates and wires objects and functions) to eliminate much of the code you would otherwise have to write. This all happens within the browser, making Angular an ideal partner with any server technology. 
 
