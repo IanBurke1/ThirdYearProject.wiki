@@ -35,5 +35,7 @@ AngularJS was built with the CRUD (Create, Read, Update, Delete) application in 
 # Node.js
 [Node.js](https://nodejs.org/en/) is an open source, cross platform Javascript runtime environment for executing JavaScript code server-side. It is built on Google Chrome's V8 JavaScript runtime for easily building fast and scalable network applications. Node.js uses an event-driven, non-blocking I/O (input/output) model that makes it lightweight and efficient, perfect for data-intensive real time applications that run across distributed devices.
 
+![](https://i.stack.imgur.com/OODYR.png)
+
 ## NPM (Node Package Manager)
 [Npm](https://www.npmjs.com/) comes by default with every Node.js installation. Npm makes it easy for JavaScript developers to share the code that they've created to solve particular problems, and for other developers to reuse that code in their own applications. These bits of code are called packages, or sometimes modules. These are reusable components available through easy installation via an online repository, with version and dependency management. A full list of packaged modules can be found on the npm website, or accessed using the npm CLI (Command Line Interface) tool that automatically gets installed with Node.js.
