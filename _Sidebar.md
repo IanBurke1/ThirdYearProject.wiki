@@ -1,5 +1,5 @@
-Introduction
-System Requirements
-Technologies
-Design Methodology
-Conclusion
+- Introduction
+- System Requirements
+- Technologies
+- Design Methodology
+- Conclusion
