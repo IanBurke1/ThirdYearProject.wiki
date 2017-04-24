@@ -1,2 +1,3 @@
-# Ionic 2 and MEAN Stack App
-Ian Burke - G00307742
+#### Welcome to my Third Year Project Wiki!
+
+Student: Ian Burke - G00307742
