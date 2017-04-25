@@ -1,1 +1,15 @@
-# References
+- Ionic 2 Documentation: https://ionicframework.com/
+- Ionic 2 tutorial: https://www.youtube.com/watch?v=O2WiI9QrS5s
+- Angular2 Documentation: https://angular.io/docs/ts/latest/
+- Nodejs Documentation: https://nodejs.org/api/
+- MongoDB Documentation: https://docs.mongodb.com/manual/
+- Express Documentation: https://expressjs.com/en/guide/routing.html
+- Ionic and Mean stack tutorial: https://www.joshmorony.com/building-a-review-app-with-ionic-2-mongodb-node/
+- Mean stack tutorial: https://www.youtube.com/watch?v=PFP0oXNNveg&t=362s
+- An introduction to the MEAN stack: https://www.sitepoint.com/introduction-mean-stack/
+- Service Providers in Ionic: https://www.joshmorony.com/an-in-depth-explanation-of-providers-in-ionic-2/
+- https://stackoverflow.com/
+- https://en.wikipedia.org/wiki/Main_Page
+- http://stackoverflow.com/questions/671118/what-exactly-is-restful-programming
+- http://stackoverflow.com/questions/19411135/what-does-express-js-do-in-the-mean-stack
+- http://stackoverflow.com/questions/6084360/using-node-js-as-a-simple-web-server
