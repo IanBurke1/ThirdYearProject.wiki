@@ -5,6 +5,17 @@ Ionic is built on top of [AngularJS](https://angularjs.org/) and [Apache Cordova
 
 ![](https://cloud.githubusercontent.com/assets/22341150/25317331/df89572e-286e-11e7-8034-1d1770fb7d0f.PNG)
 
+# Why Ionic 2?
+
+### Components and Directives
+In Ionic 1 and angular 1, there were controllers and $scope which were difficult and complex sometimes when working on ionic apps. Angular 2 has replaced controllers and scope with components and directives. Components are directives with a template.  In Angular 2 everything is a component. Components are the main way to build and specify elements and logic on the page. All the code related to a component gets packaged together and separately from other components. Directives changes the appearance or behavior of the DOM (Document Object Model) element.
+
+### Dependency Injection
+New and improved dependency injection model in Angular2 opens more opportunities for component/object-based work. The dependency injection consists of 3 parts. 1. The injector which contains the API's to inject the dependencies and make dependency injection available. 2. Bindings make it possible for dependencies to be named.  3. The actual dependencies of the object are generated so they can be injected. A special application of dependency injection is HTTP. A HTTP object can be injected. On this object operations can be performed.
+
+### TypeScript
+TypeScript is a form of JavaScript which knows types and classes and can be compiled to JavaScript. TypeScript includes many aspects of object orientation such as inheritance and interfaces. Angular2 uses TypeScript because of its functionality and its libraries can be used e.g. you can use the MongDB interface because it already has a connector in TypeScript.
+
 # MEAN Stack
 MEAN is an acronym which stands for [MongoDB](https://www.mongodb.com/), [Express](https://expressjs.com/), [Angularjs](https://angular.io/) and [Nodejs](https://nodejs.org/en/). The MEAN stack is a collection of javascript based technologies used to develop web applications. Nodejs and Express is used to build the server. The Angular app will make http calls to the server to retrieve/POST data. The server will hook up to a Mongo Database. There are two sides to the stack, the front-end and the back-end. The only thing connecting the two ends will be HTTP calls. So you will build the server/database totally separate and different than the front end. MEAN is full stack javascript.
 ![](https://cask.scotch.io/2013/11/mean.jpg)
