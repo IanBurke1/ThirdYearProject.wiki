@@ -6,3 +6,4 @@ Welcome to the ThirdYearProject wiki!
 - [Technologies](https://github.com/ianburkeixiv/ThirdYearProject/wiki/Technologies)
 - [Design Methodology](https://github.com/ianburkeixiv/ThirdYearProject/wiki/Design-Methodology)
 - [Conclusion](https://github.com/ianburkeixiv/ThirdYearProject/wiki/Conclusion)
+- [References](https://github.com/ianburkeixiv/ThirdYearProject/wiki/References)
