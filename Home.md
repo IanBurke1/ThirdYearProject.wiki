@@ -1,4 +1,4 @@
-### Welcome to the ThirdYearProject wiki!
+Welcome to the ThirdYearProject wiki!
 
 # Table of contents
 - [Introduction](https://github.com/ianburkeixiv/ThirdYearProject/wiki/Introduction)
