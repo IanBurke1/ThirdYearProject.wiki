@@ -8,6 +8,8 @@ The MEAN stack are all JavaScript technologies that work together to allow you c
 Example shown, except the client side will be Ionic 2 application.
 ![](http://www.codeproject.com/KB/Nodejs/1070392/globalArchitecture.png)
 
+The Node server interacts with MongoDB database using [Mongoose](http://mongoosejs.com/). Mongoose is an object modelling package for Node. It wraps up the data posted from the Ionic app and adds it to MongoDB database and the same goes for retrieval. 
+
 ## Ionic providers
 Providers create a service that provides functionality to your application. The role of a provider might include things like fetching data from a server, perform operations on data and data sharing. A provider abstracts the functionality away from specific components in Ionic. Using a provider makes the code base more maintainable and manageable. Providers use dependency injection to inject the provider in the constructor of any component that is using it. I have used the provider service in the ionic app to fetch data from the server, post data to the server and delete data.
 
